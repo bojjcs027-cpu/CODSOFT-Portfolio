@@ -1,0 +1,33 @@
+<svg width="600" height="660" viewBox="0 0 600 660" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#3a4a80" stroke-width="1" opacity="0.35"/>
+    </pattern>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2b3a67"/>
+      <stop offset="100%" stop-color="#1c2747"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="660" fill="url(#bg)"/>
+  <rect width="600" height="660" fill="url(#grid)"/>
+
+  <!-- corner ticks -->
+  <g stroke="#e9e6df" stroke-width="2" opacity="0.6">
+    <path d="M20 60 V20 H60" fill="none"/>
+    <path d="M540 20 H580 V60" fill="none"/>
+    <path d="M580 600 V640 H540" fill="none"/>
+    <path d="M60 640 H20 V600" fill="none"/>
+  </g>
+
+  <!-- abstract silhouette -->
+  <circle cx="300" cy="270" r="105" fill="#b9832a" opacity="0.9"/>
+  <path d="M130 560 C130 430 210 380 300 380 C390 380 470 430 470 560 L470 600 L130 600 Z" fill="#b9832a" opacity="0.9"/>
+
+  <g fill="#e9e6df" opacity="0.85" font-family="monospace" font-size="15" letter-spacing="2">
+    <text x="300" y="480" text-anchor="middle" fill="#1c2747" font-weight="600" font-size="16">REPLACE</text>
+    <text x="300" y="502" text-anchor="middle" fill="#1c2747" font-weight="600" font-size="16">WITH PHOTO</text>
+  </g>
+
+  <text x="40" y="630" fill="#e9e6df" font-family="monospace" font-size="12" letter-spacing="1" opacity="0.7">FIG.01 — PORTRAIT / 600×660</text>
+</svg>

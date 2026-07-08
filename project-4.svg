@@ -1,0 +1,21 @@
+<svg width="800" height="500" viewBox="0 0 800 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#41528e"/><stop offset="100%" stop-color="#1c2747"/>
+    </linearGradient>
+    <pattern id="grid4" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#e9e6df" stroke-width="1" opacity="0.06"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#g4)"/>
+  <rect width="800" height="500" fill="url(#grid4)"/>
+  <!-- layout / wireframe icon -->
+  <g transform="translate(230,150)">
+    <rect x="0" y="0" width="340" height="200" rx="4" fill="none" stroke="#f4f2ec" stroke-width="2" opacity="0.4"/>
+    <rect x="16" y="16" width="308" height="34" rx="2" fill="#b9832a"/>
+    <rect x="16" y="64" width="140" height="120" rx="2" fill="#f4f2ec" opacity="0.3"/>
+    <rect x="168" y="64" width="156" height="56" rx="2" fill="#f4f2ec" opacity="0.3"/>
+    <rect x="168" y="128" width="156" height="56" rx="2" fill="#f4f2ec" opacity="0.3"/>
+  </g>
+  <text x="40" y="460" fill="#e9e6df" font-family="monospace" font-size="13" letter-spacing="1" opacity="0.55">FIG.03.D — STUDIO SITE / LANDING PAGE</text>
+</svg>
